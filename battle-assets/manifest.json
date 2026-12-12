@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "title": "Les armées de Rokugan",
+  "created": "2026-10-20",
+  "provenance": {
+    "source": "Création originale générée par IA",
+    "tool": "image_gen.imagegen",
+    "project": "Chroniques de Rokugan",
+    "style": "Pixel art 16 bits, jade, parchemin et vermillon"
+  },
+  "units": {
+    "file": "units-atlas.png",
+    "width": 1254,
+    "height": 1254,
+    "columns": 4,
+    "rows": 8,
+    "cellWidth": 313.5,
+    "cellHeight": 156.75,
+    "transparent": true,
+    "poses": {
+      "idle": 0,
+      "walk1": 1,
+      "walk2": 2,
+      "attack": 3
+    },
+    "unitRows": {
+      "yari": 0,
+      "katana": 1,
+      "archers": 2,
+      "cavalry": 3,
+      "monks": 4,
+      "shugenja": 5,
+      "trolls": 6,
+      "tengu": 7
+    },
+    "rowBounds": {
+      "yari": {
+        "y": 0,
+        "height": 150
+      },
+      "katana": {
+        "y": 150,
+        "height": 143
+      },
+      "archers": {
+        "y": 293,
+        "height": 166
+      },
+      "cavalry": {
+        "y": 459,
+        "height": 175
+      },
+      "monks": {
+        "y": 634,
+        "height": 152
+      },
+      "shugenja": {
+        "y": 786,
+        "height": 148
+      },
+      "trolls": {
+        "y": 934,
+        "height": 155
+      },
+      "tengu": {
+        "y": 1089,
+        "height": 165
+      }
+    },
+    "note": "Utiliser rowBounds pour respecter les baselines mesurées; mirroring horizontal pour le camp opposé."
+  },
+  "background": {
+    "file": "battlefield.png",
+    "width": 1536,
+    "height": 1024,
+    "transparent": false
+  },
+  "scenery": {
+    "file": "props-atlas.png",
+    "width": 1774,
+    "height": 887,
+    "columns": 4,
+    "rows": 2,
+    "cellWidth": 443.5,
+    "cellHeight": 443.5,
+    "transparent": true,
+    "items": {
+      "bamboo": {
+        "column": 1,
+        "row": 0
+      },
+      "rock": {
+        "column": 2,
+        "row": 0
+      },
+      "barricade": {
+        "column": 3,
+        "row": 0
+      },
+      "torii": {
+        "column": 0,
+        "row": 1
+      },
+      "banner": {
+        "column": 1,
+        "row": 1
+      },
+      "bridge": {
+        "column": 2,
+        "row": 1
+      },
+      "pine": {
+        "column": 0,
+        "row": 0
+      },
+      "smoke": {
+        "column": 3,
+        "row": 1
+      }
+    }
+  },
+  "usage": {
+    "smoothing": false,
+    "orientation": "Sprites orientés vers la droite; retourner horizontalement pour le camp adverse.",
+    "animation": "idle 0, marche 1↔2, attaque 3.",
+    "counts": {
+      "unitTypes": 8,
+      "unitFrames": 32,
+      "scenerySprites": 8,
+      "backgrounds": 1
+    }
+  }
+}
