@@ -7,7 +7,8 @@ RewriteEngine On
 RewriteRule (^|/)(\.git|_gateway)(/|$) - [F,END,NC]
 RewriteCond %{HTTPS} !=on
 RewriteRule ^ https://l5r-chroniques.ygora.net%{REQUEST_URI} [R=308,END,NE]
-RewriteCond %{REQUEST_FILENAME} -f [OR]
-RewriteCond %{REQUEST_FILENAME} -d
+# Public directories may share a name with an application page (for example /roll20).
+# Serve actual files directly and send directory URLs through the application.
+RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^ - [END]
 RewriteRule ^ index.php [QSA,END]
